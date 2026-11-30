@@ -7,3 +7,4 @@ data   main   lekttion_main_1   lektion_data_1   lektion_main_2   lektion_data_2
 4) main - path 9 & data - get_shopping_list har svarte.
 5) main - path 12 & data - remove_shopping_list har svartet.
 6) main - path 16 & data - get_scores har svartet.
+7) main - path 19 & data - get_temperatures har svartet.

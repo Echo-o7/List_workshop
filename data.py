@@ -4,7 +4,7 @@ shopping_list = ["Fruit", "Milk", "Bread", "Eggs", "Cheese"]
 random_item_list = ["Meat", "Fish", "Pork", "Chicken", "Vegetables"]
 
 def get_temperatures(): #3.
-    temperatures = [12, 15, 18, 14, 11]
+    temperatures = [12, 15, 18, 14, 11, 13, 16, 17]
     return temperatures
 def get_cities(): #3.
     return ["Göteborg", "Malmö", "Stockholm", "Majorna"]

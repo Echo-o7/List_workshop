@@ -9,3 +9,4 @@ data   main   lekttion_main_1   lektion_data_1   lektion_main_2   lektion_data_2
 6) main - path 16 & data - get_scores har svartet.
 7) main - path 19 & data - get_temperatures har svartet.
 8) main - path 22 & data - collect_scores har svaret.
+9) main - path 25 & data - get_scores & show - show_scores har svaret.

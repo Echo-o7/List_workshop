@@ -23,7 +23,7 @@ def remove_shopping_list(): #5)
     shopping_list.pop(random.randrange(len(shopping_list)))
     return shopping_list
 def get_scores(): #6)
-    scores = [1, 71, 36, 83, 26, 53, 97, 14, 53, 40]
+    scores = [random.randrange(1, 100), random.randrange(1, 100), random.randrange(1, 100), random.randrange(1, 100), random.randrange(1, 100), random.randrange(1, 100), random.randrange(1, 100), random.randrange(1, 100), random.randrange(1, 100), random.randrange(1, 100)]
     return scores
 def collect_scores(): #8)
     scores = []

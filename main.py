@@ -1,6 +1,7 @@
 import numpy
 import random
 import data
+import show
 
 temperatures = data.get_temperatures()
 cities = data.get_cities()
@@ -135,12 +136,13 @@ while path_loop == True:
         print("högsta är", max(scores1))
         print("minsta är", min(scores1))
         print("summan är", sum(scores1)/len(scores1))
-    elif Path == "23":
-        None
-    elif Path == "24":
-        None
-    elif Path == "25":
-        None
+    elif Path == "23": #9.
+        show.show_temperatures(temperatures)
+    elif Path == "24": #9.
+        show.show_Temperatures(temperatures)
+    elif Path == "25": #9)
+        data.get_scores()
+        show.show_scores(scores)
     path_loop = False
     #WIP
     #tired making it so it asked if you wanted to loop or not, but it doesn't want to do the choice you said

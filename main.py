@@ -47,14 +47,14 @@ while path_loop == True:
     elif Path == "9": #4)
         print(shopping)
     elif Path == "10": #5.
-        names = ["Anna", "Erik", "Sara", "Johan"]
-        names.pop(1)
-        print(names)
+        nameS = ["Anna", "Erik", "Sara", "Johan"]
+        nameS.pop(1)
+        print(nameS)
     elif Path == "11": #5.
-        names = ["Anna", "Erik", "Sara", "Johan"]
-        removed_name = names.pop(1)
+        namEs = ["Anna", "Erik", "Sara", "Johan"]
+        removed_name = namEs.pop(1)
         print("Borttaget namn:", removed_name)
-        print("Kvar i listan:", names)
+        print("Kvar i listan:", namEs)
     elif Path == "12": #5)
         print(Shopping)
     elif Path == "13": #6.
@@ -111,12 +111,30 @@ while path_loop == True:
         for temperature in temperatures:
             if middle < temperature:
                 print(temperature)
-    elif Path == "20":
-        None
-    elif Path == "21":
-        None
-    elif Path == "22":
-        None
+    elif Path == "20": #8.
+        names = []
+        for i in range(3):
+          name = input("Skriv ett namn: ")
+          names.append(name)
+
+        print("Du skrev in:")
+
+        for name in names:
+            print(name)
+    elif Path == "21": #8.
+        numbers = []
+        for i in range(3):
+            number = int(input("Skriv ett heltal: "))
+            numbers.append(number)
+        print("Talen:", numbers)
+        print("Summan:", sum(numbers))
+    elif Path == "22": #8)
+        scores1 = data.collect_scores()
+        for score in scores1:
+            print(score)
+        print("högsta är", max(scores1))
+        print("minsta är", min(scores1))
+        print("summan är", sum(scores1)/len(scores1))
     elif Path == "23":
         None
     elif Path == "24":

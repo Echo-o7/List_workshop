@@ -25,3 +25,9 @@ def remove_shopping_list(): #5)
 def get_scores(): #6)
     scores = [1, 71, 36, 83, 26, 53, 97, 14, 53, 40]
     return scores
+def collect_scores(): #8)
+    scores = []
+    for i in range(5):
+        score = int(input("kan jag få en score som är : "))
+        scores.append(score)
+    return scores
